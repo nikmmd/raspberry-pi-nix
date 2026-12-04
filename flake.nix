@@ -21,7 +21,7 @@
     };
     rpi-linux-6_18-bin = {
       flake = false;
-      url = "github:raspberrypi/firmware/ab5c7f86283ceb58b7adb269cae1d16092a31bf6";
+      url = "github:raspberrypi/firmware/d38af811ee125d19492fc0666a29477619b2bc07";
     };
     rpi-firmware-src = {
       flake = false;

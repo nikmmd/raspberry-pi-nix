@@ -154,17 +154,17 @@
     "rpi-linux-6_18-bin": {
       "flake": false,
       "locked": {
-        "lastModified": 1793629266,
-        "narHash": "sha256-llSD7dneWF7Sw34ziy+XKVFAucvfI837klmin12sfbE=",
+        "lastModified": 1796331247,
+        "narHash": "sha256-vkd3HMlUju6grQGJOnDkw8usM4cTLkBYkWSJBZfhQSE=",
         "owner": "raspberrypi",
         "repo": "firmware",
-        "rev": "ab5c7f86283ceb58b7adb269cae1d16092a31bf6",
+        "rev": "d38af811ee125d19492fc0666a29477619b2bc07",
         "type": "github"
       },
       "original": {
         "owner": "raspberrypi",
         "repo": "firmware",
-        "rev": "ab5c7f86283ceb58b7adb269cae1d16092a31bf6",
+        "rev": "d38af811ee125d19492fc0666a29477619b2bc07",
         "type": "github"
       }
     },
