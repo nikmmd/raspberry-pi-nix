@@ -137,11 +137,11 @@
     "rpi-linux-6_12-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796143245,
-        "narHash": "sha256-u8ib6WdvqkC61JIO2+ZLNUjLV7rmBU01KUb4z0xTsME=",
+        "lastModified": 1796654703,
+        "narHash": "sha256-3ncwnc7bc+837LfqcFKxUnUJpanCV4YfNpv2gofiIxY=",
         "owner": "raspberrypi",
         "repo": "linux",
-        "rev": "75fdb7c4ce1c70a8febfb4ecded4067b2786bebc",
+        "rev": "776da841060dc075462efd05e9a7fdbcdddd1997",
         "type": "github"
       },
       "original": {
